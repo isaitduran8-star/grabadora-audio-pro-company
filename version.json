@@ -1,0 +1,8 @@
+{
+  "packageName": "com.procompany.grabadora",
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://github.com/isaitduran8-star/grabadora-audio-pro-company/releases/download/v1.14/GrabadoraAudioProCompany.apk",
+  "sha256": "79c8f9cd16a8a9546df8f30d6e9b646ef89fdba69aa42e84cdd6cb81bb279805",
+  "notas": "Actualizaciones por version.json con verificación SHA-256 y de firma del APK. Diálogo con novedades, descarga con progreso e instalador del sistema."
+}
