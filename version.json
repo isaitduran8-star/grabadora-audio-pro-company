@@ -1,8 +1,8 @@
 {
   "packageName": "com.procompany.grabadora",
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apkUrl": "https://github.com/isaitduran8-star/grabadora-audio-pro-company/releases/download/v1.14/GrabadoraAudioProCompany.apk",
-  "sha256": "79c8f9cd16a8a9546df8f30d6e9b646ef89fdba69aa42e84cdd6cb81bb279805",
-  "notas": "Actualizaciones por version.json con verificación SHA-256 y de firma del APK. Diálogo con novedades, descarga con progreso e instalador del sistema."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://github.com/isaitduran8-star/grabadora-audio-pro-company/releases/download/v1.15/GrabadoraAudioProCompany.apk",
+  "sha256": "775cd0938f7997ccffd2e3ec764369e6410c820aa80842f1f8ea5fa743730ce7",
+  "notas": "Detención automática configurable; grabaciones diarias programadas; unir grabaciones; normalizar volumen y quitar silencios; grabaciones privadas con PIN o huella; nombre automático con fecha y hora o preguntar al detener; carpeta de destino configurable; bucle y salto entre marcadores; exportar notas y marcadores en ZIP o texto."
 }
