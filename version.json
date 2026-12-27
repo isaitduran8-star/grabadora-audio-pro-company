@@ -1,8 +1,8 @@
 {
   "packageName": "com.procompany.grabadora",
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://github.com/isaitduran8-star/grabadora-audio-pro-company/releases/download/v1.15/GrabadoraAudioProCompany.apk",
-  "sha256": "775cd0938f7997ccffd2e3ec764369e6410c820aa80842f1f8ea5fa743730ce7",
-  "notas": "Detención automática configurable; grabaciones diarias programadas; unir grabaciones; normalizar volumen y quitar silencios; grabaciones privadas con PIN o huella; nombre automático con fecha y hora o preguntar al detener; carpeta de destino configurable; bucle y salto entre marcadores; exportar notas y marcadores en ZIP o texto."
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://github.com/isaitduran8-star/grabadora-audio-pro-company/releases/download/v1.16/GrabadoraAudioProCompany.apk",
+  "sha256": "282805dae884f0076994f1a2ccb491cc16fae7e3d9945e18782de42bf7f983ee",
+  "notas": "Etiquetas o carpetas por grabación: varias etiquetas separadas por comas, filtro por etiqueta, búsqueda por etiqueta y conservación al renombrar o restaurar. Importar audios externos con el selector del sistema (varios archivos; M4A, WAV, MP3, AAC, OGG, OPUS, FLAC, AMR, 3GP, WMA, MKA)."
 }
